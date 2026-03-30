@@ -1,0 +1,11 @@
+.orcaslicer_machine_id
+BambuNetworkEngine.conf
+OrcaSlicer.conf
+OrcaSlicer.conf.bak
+hms/
+log/
+plugins/
+printers/
+system/
+user_backup-v2.3.2-beta2/
+user_backup-v2.3.2/

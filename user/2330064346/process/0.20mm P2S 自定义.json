@@ -1,0 +1,22 @@
+{
+    "from": "User",
+    "inherits": "0.20mm Standard @BBL P2S",
+    "inner_wall_acceleration": "2000",
+    "name": "0.20mm P2S 自定义",
+    "outer_wall_acceleration": "2000",
+    "prime_tower_infill_gap": "100%",
+    "print_extruder_id": [
+        "1",
+        "1"
+    ],
+    "print_extruder_variant": [
+        "Direct Drive Standard",
+        "Direct Drive High Flow"
+    ],
+    "print_settings_id": "0.20mm P2S 自定义",
+    "reduce_crossing_wall": "1",
+    "sparse_infill_acceleration": "2000%",
+    "sparse_infill_pattern": "gyroid",
+    "version": "2.4.0.10",
+    "wall_sequence": "outer wall/inner wall"
+}

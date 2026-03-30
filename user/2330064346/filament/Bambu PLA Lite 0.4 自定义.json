@@ -1,0 +1,16 @@
+{
+    "filament_extruder_variant": [
+        "Direct Drive Standard",
+        "Direct Drive High Flow"
+    ],
+    "filament_settings_id": [
+        "Bambu PLA Lite 0.4 自定义"
+    ],
+    "from": "User",
+    "inherits": "Bambu PLA Lite @BBL P2S 0.4 nozzle",
+    "name": "Bambu PLA Lite 0.4 自定义",
+    "slow_down_for_layer_cooling": [
+        "0"
+    ],
+    "version": "2.4.0.10"
+}

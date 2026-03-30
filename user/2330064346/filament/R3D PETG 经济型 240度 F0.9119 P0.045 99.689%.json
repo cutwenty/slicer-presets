@@ -1,0 +1,26 @@
+{
+    "enable_pressure_advance": [
+        "1"
+    ],
+    "filament_extruder_variant": [
+        "Direct Drive Standard",
+        "Direct Drive High Flow"
+    ],
+    "filament_flow_ratio": [
+        "0.9119",
+        "nil"
+    ],
+    "filament_settings_id": [
+        "R3D PETG 经济型 240度 F0.9119 P0.045 99.689%"
+    ],
+    "filament_shrink": [
+        "99.689%"
+    ],
+    "from": "User",
+    "inherits": "R3D PETG 经济型 @Bambu Lab P2S 0.4 nozzle",
+    "name": "R3D PETG 经济型 240度 F0.9119 P0.045 99.689%",
+    "pressure_advance": [
+        "0.045"
+    ],
+    "version": "2.4.0.10"
+}

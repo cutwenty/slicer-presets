@@ -1,0 +1,13 @@
+{
+    "filament_extruder_variant": [
+        "Direct Drive Standard",
+        "Direct Drive High Flow"
+    ],
+    "filament_settings_id": [
+        "R3D PETG 经济型 240度"
+    ],
+    "from": "User",
+    "inherits": "R3D PETG 经济型 @Bambu Lab P2S 0.4 nozzle",
+    "name": "R3D PETG 经济型 240度",
+    "version": "2.4.0.10"
+}
